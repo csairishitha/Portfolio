@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>C SAI RISHITHA — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9a9eb2; --accent:#6ee7a4; --glass: rgba(255,255,255,0.04);
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,-apple-system,"Helvetica Neue",Arial}
+    body{background:linear-gradient(180deg,#071029 0%, #071827 60%);color:#e6eef6;display:flex;justify-content:center;padding:36px}
+    .wrap{width:100%;max-width:var(--max-width)}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#5eead4);display:flex;align-items:center;justify-content:center;color:#052024;font-weight:800}
+    h1{margin:0;font-size:18px}
+    .subtitle{font-size:13px;color:var(--muted)}
+
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px}
+    nav a:hover{background:var(--glass);color:var(--accent)}
+
+    main{display:grid;grid-template-columns:360px 1fr;gap:24px}
+
+    /* left column */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+    .profile{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .avatar{width:120px;height:120px;border-radius:16px;background:linear-gradient(180deg,#0ea5a4,#34d399);display:flex;align-items:center;justify-content:center;font-weight:800;color:#052024;font-size:28px;margin-bottom:12px}
+    .role{color:var(--accent);font-weight:700}
+    .location{color:var(--muted);font-size:13px}
+
+    .section{margin-top:18px}
+    .section h3{margin:0 0 8px 0;font-size:14px}
+    .meta{font-size:14px;color:var(--muted);line-height:1.45}
+    .progress{height:8px;background:rgba(255,255,255,0.03);border-radius:10px;overflow:hidden;margin-top:8px}
+    .progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#34d399)}
+
+    /* right column */
+    .hero{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:14px}
+    .hero h2{margin:0 0 6px 0}
+    .hero p{margin:0;color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+    .card.small{padding:14px}
+
+    .projects .project{border-radius:10px;padding:14px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));margin-bottom:12px}
+    .project h4{margin:0 0 6px 0}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:12px;color:var(--muted)}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    .contact-links{display:flex;flex-direction:column;gap:8px}
+    .contact-links a{color:var(--accent);text-decoration:none;font-weight:600}
+
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#34d399);color:#052024;font-weight:700;text-decoration:none}
+
+    @media (max-width:980px){main{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">CSR</div>
+        <div>
+          <h1>C SAI RISHITHA</h1>
+          <div class="subtitle">Software Developer — Aspiring | Java • Frontend </div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- left column -->
+      <aside>
+        <div class="card">
+          <div class="profile">
+            <img src="/asset/profile.jpg" alt="Photo" class="avatar" style="object-fit:cover;"/>
+            <div class="role">Software Developer</div>
+            <div class="location">Palamaner, Andhra Pradesh, India</div>
+            <p style="margin-top:12px;color:var(--muted);font-size:14px;">Aspiring software developer with strong foundations in computer science, Java, and frontend technologies, with hands-on experience in machine learning and product development.</p>
+          </div>
+
+          <div class="section">
+            <h3>Career Objective</h3>
+            <p class="meta">To work in a professional atmosphere that helps me gain knowledge of the latest technologies in IT and contribute positively to the growth of the organization. Seeking a challenging role to leverage my technical and problem-solving skills to deliver impactful solutions.</p>
+          </div>
+
+          <div class="section">
+            <h3>Skills</h3>
+            <div class="meta" style="margin-bottom:8px"><strong>Technical:</strong> Java, HTML, CSS, JavaScript, React, Machine Learning, XGBoost</div>
+            <div class="meta"><strong>Soft:</strong> Communication · Problem Solving</div>
+          </div>
+
+          <div class="section">
+            <h3>Contact</h3>
+            <div class="contact-links">
+              <a href="mailto:csairishitha@gmail.com">csairishitha@gmail.com</a>
+              <a href="tel:+919515589754">+91 95155 89754</a>
+              <a href="https://www.linkedin.com/in/c-sai-rishitha-b94651309" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://github.com/csairishitha" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <div style="margin-top:10px"><a class="btn" href="#contact">Get in touch</a></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Certifications & Achievements</h3>
+          <ul class="meta" style="padding-left:18px;margin:8px 0 0 0">
+            <li>SIET 2024 — Asia Pacific University (Certificate)</li>
+            <li>OCI 2024 Generative AI Certified Professional</li>
+            <li>AWS Cloud Practitioner</li>
+            <li>Introduction to Java — Great Learning</li>
+            <li>Web Dev — Internshala</li>
+            <li>NPTEL Silver Elite (IoT & Technical English)</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- right column -->
+      <section>
+        <div id="home" class="hero card">
+          <div class="grid">
+            <div class="card small">
+              <h3>Experience</h3>
+              <p class="meta"><strong>Intern — Garuda Aerospace Pvt. Ltd.</strong><br>Project Manager (Intern), Chennai<br>Coordinated project activities, tracked milestones and analyzed survey/interview data to support decision-making.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="projects" class="projects" style="margin-top:16px">
+          <h3>Projects</h3>
+
+          <div class="project">
+            <h4>Pulmonary Disease Prediction By Using Machine Learning Techniques</h4>
+            <p class="meta">Utilized Random Forest (RF) to analyze diseases. Trained the model to identify various insurances in medical field where the model
+             achieved ~90% accuracy to help early identification and support provider decisions.</p>
+            <div class="tags" style="margin-top:10px"><span class="tag">Machine Learning</span><span class="tag">Random Forest</span><span class="tag">Data Analysis</span></div>
+          </div>
+
+          <div class="project">
+            <h4>Universal Water Reminder</h4>
+            <p class="meta">Designed a standalone hydration reminder device that attaches to water purifiers and alerts users at regular intervals with an audible beep. Simple, accessible product focused on homes, offices, and elderly care.</p>
+            <a href="https://drive.google.com/file/d/1ZDJd3h8Jj-3v75SPdaY-MAAJmK3oXaIg/view?usp=drivesdk">View Product</a><div class="tags" style="margin-top:10px"><span class="tag">Product Design</span><span class="tag">Embedded</span><span class="tag">Accessibility</span></div>
+          </div>
+        </div>
+
+        <div id="experience" class="card" style="margin-top:16px">
+          <h3>Experience & Responsibilities</h3>
+          <p class="meta">As a Project Manager intern at Garuda Aerospace, I coordinated meetings, tracked progress against milestones, and collected & analyzed qualitative and quantitative data to support project decisions. I contributed to planning, communication and reporting improvements.</p>
+        </div>
+
+        <div id="education" class="card" style="margin-top:16px">
+          <h3>Education</h3>
+          <ol class="meta" style="padding-left:18px;margin:8px 0 0 0">
+            <li><strong>B.E. Computer Science & Engineering</strong> — Saveetha School of Engineering, Chennai (2025). CGPA: 8.8</li>
+            <li><strong>Intermediate</strong> — Sai Sri Chaitanya Junior College, Palamaner (2021). 86.2%</li>
+            <li><strong>SSC</strong> — Z.P. Girls High School, Palamaner (2019). CGPA: 9.7</li>
+          </ol>
+        </div>
+
+        <div id="contact" class="card" style="margin-top:16px">
+          <h3>Contact</h3>
+          <p class="meta">I'm interested in software development roles, internships, or collaborations. Feel free to reach out via email, phone, LinkedIn or GitHub.</p>
+          <p class="meta" style="margin-top:8px"><strong>Email:</strong> <a href="mailto:csairishitha@gmail.com">csairishitha@gmail.com</a></p>
+          <p class="meta"><strong>Phone:</strong> <a href="tel:+919515589754">+91 95155 89754</a></p>
+          <p style="margin-top:10px"><a class="btn" href="mailto:csairishitha@gmail.com?subject=Opportunity">Email me</a> <a class="btn" style="margin-left:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent);" href="https://github.com/csairishitha" target="_blank">View GitHub</a></p>
+
+          <div style="margin-top:12px;color:var(--muted)">
+            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/c-sai-rishitha-b94651309" target="_blank" rel="noopener">/in/c-sai-rishitha-b94651309</a>
+          </div>
+        </div>
+
+        <footer>
+          Made with care • C SAI RISHITHA — © <span id="year"></span>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('nav a, a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href=a.getAttribute('href');
+        if(href.startsWith('#')){e.preventDefault();const el=document.querySelector(href);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+      });
+    });
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // lightweight print resume
+    function buildResumeText(){
+      return `C SAI RISHITHA\nSoftware Developer\nEmail: csairishitha@gmail.com\nPhone: +91 95155 89754`;
+    }
+    // keyboard shortcut: press R to download a simple text resume
+    window.addEventListener('keydown', e=>{if(e.key.toLowerCase()==='r'){const blob=new Blob([buildResumeText()],{type:'text/plain'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='C_Sai_Rishitha_resume.txt';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);}}
+    );
+  </script>
+</body>
+</html>
